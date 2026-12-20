@@ -1,4 +1,4 @@
-# MarketOps — Market Research Operations Intelligence Platform
+# MarketOps - Market Research Operations Intelligence Platform
 
 An enterprise-style market research operations platform built with **Python, Streamlit, SQLite and Pandas**. MarketOps brings research portfolio management, market opportunity analysis, competitor benchmarking, vendor performance, budget tracking and evidence governance into one workspace.
 
